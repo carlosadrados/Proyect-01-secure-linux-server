@@ -87,7 +87,7 @@ sudo apt install nginx -y
 
 The deployed webpage is publicly accessible at:
 
-👉 http://18.203.135.43
+http://18.203.135.43
 
 The custom HTML file was placed in:
 
